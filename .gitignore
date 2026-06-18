@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*$py.class
+
+# Databases
+*.sqlite3
+
+# Environments and Secrets
+.env
+.env.local
+.env.*.local
+venv/
+env/
+ENV/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local media/uploads in microservices
+**/media/uploads/
+**/media/processed/
+*/media/uploads/
+*/media/processed/
+
+# Node modules
+node_modules/
+dist/
+dist-ssr/

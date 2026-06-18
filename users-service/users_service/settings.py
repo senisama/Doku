@@ -151,5 +151,12 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 SUBSCRIPTION_SERVICE_URL = "http://127.0.0.1:8001"
 
 CORS_ALLOW_ALL_ORIGINS = True
-CSRF_TRUSTED_ORIGINS = ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174']
+CSRF_TRUSTED_ORIGINS = ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174',"https://%2A.ngrok-free.dev", # This allows the ngrok tunnel itself
+]
 
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "http://127.0.0.1:5173",
+    "http://127.0.0.1:5174",
+]

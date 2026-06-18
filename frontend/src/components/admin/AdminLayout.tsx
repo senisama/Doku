@@ -8,7 +8,6 @@ import {
   Tag,
   Shield,
   AlertCircle,
-  Server,
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { api } from "../../services/api";
@@ -45,11 +44,6 @@ const AdminLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       icon: <AlertCircle size={18} strokeWidth={1.5} />,
       label: "Support",
       path: "/admin/problems",
-    },
-    {
-      icon: <Server size={18} strokeWidth={1.5} />,
-      label: "System",
-      path: "/admin/system",
     },
   ];
 

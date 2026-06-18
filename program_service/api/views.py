@@ -59,9 +59,10 @@ class GenerateProgramView(APIView):
                 program_json["id"] = db_program.id
                 return Response(program_json, status=status.HTTP_200_OK)
             except Exception as e:
-                print("General Exception:", e)
+                import traceback
+                traceback.print_exc()
                 return Response(
-                    {"detail": "Internal Server Error while generating the program."},
+                    {"detail": f"Internal Server Error while generating the program: {str(e)}"},
                     status=status.HTTP_500_INTERNAL_SERVER_ERROR
                 )
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)

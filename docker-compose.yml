@@ -37,6 +37,8 @@ services:
       - "8004:8004"
     volumes:
       - ./pushup_service:/app
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
     command: python manage.py runserver 0.0.0.0:8004
 
   users_service:
@@ -70,5 +72,7 @@ services:
     volumes:
       - ./food-detction-service:/app
     command: python app.py
+
+
 
   
